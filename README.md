@@ -146,7 +146,7 @@ workflow     Git · GitHub Actions · Markdown · AI-assisted coding
 </p>
 
 <p align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=hechangjia&theme=github-dark&hide_border=true&background=00000000" alt="GitHub streak" />
+  <img height="165" src="https://streak-stats.demolab.com?user=hechangjia&theme=github-dark&hide_border=true&background=0d1117&ring=22d3ee&fire=f472b6&currStreakLabel=a7f3d0&sideLabels=94a3b8&dates=94a3b8" alt="GitHub streak" />
 </p>
 
 <p align="center">
