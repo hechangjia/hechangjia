@@ -136,12 +136,17 @@ workflow     Git · GitHub Actions · Markdown · AI-assisted coding
 ## `./metrics`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hechangjia&show_icons=true&include_all_commits=true&rank_icon=github&theme=transparent&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hechangjia&layout=compact&langs_count=8&theme=transparent&hide_border=true" alt="Top languages" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hechangjia&theme=github_dark" alt="GitHub contribution summary" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hechangjia&theme=github-compact&hide_border=true&area=true" alt="Contribution graph" width="100%" />
+  <img height="165" src="https://streak-stats.demolab.com?user=hechangjia&theme=github-dark&hide_border=true&background=00000000" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/commit-activity/m/hechangjia/hechangjia?style=flat-square&label=commits%20this%20month" alt="Commits this month" />
+  <img src="https://img.shields.io/github/created-at/hechangjia/hechangjia?style=flat-square&label=profile%20repo%20created" alt="Profile repo created" />
+  <img src="https://img.shields.io/github/repo-size/hechangjia/hechangjia?style=flat-square&label=README%20repo%20size" alt="Repository size" />
 </p>
 
 ## `./connect`
