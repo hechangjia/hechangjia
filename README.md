@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-terminal.svg" alt="Bruce Chia personal lab terminal" width="100%" />
+  <img src="./assets/profile-lab.svg" alt="Bruce Chia personal lab terminal" width="100%" />
 
   <p>
     <a href="https://github.com/hechangjia?tab=followers"><img src="https://img.shields.io/github/followers/hechangjia?label=followers&style=flat-square&labelColor=161b22" alt="GitHub followers" /></a>
