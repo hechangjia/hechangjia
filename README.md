@@ -1,140 +1,37 @@
-<div align="center">
-  <img src="./assets/profile-lab.svg" alt="Bruce Chia personal lab terminal" width="100%" />
+<img src="./assets/profile-lab.svg" alt="bruce@njupt:~$ whoami → hechangjia · Bruce Chia · INFP-T，戴耳机的像素企鹅坐在月光下的终端前。" width="100%">
 
-  <p>
-    <a href="https://github.com/hechangjia?tab=followers"><img src="https://img.shields.io/github/followers/hechangjia?label=followers&style=flat-square&labelColor=161b22" alt="GitHub followers" /></a>
-    <a href="https://github.com/hechangjia?tab=repositories"><img src="https://img.shields.io/github/stars/hechangjia?affiliations=OWNER&style=flat-square&color=0d1117&labelColor=161b22" alt="GitHub stars" /></a>
-    <a href="https://github.com/hechangjia/hechangjia/commits/master"><img src="https://img.shields.io/github/last-commit/hechangjia/hechangjia?style=flat-square&color=0d1117&labelColor=161b22" alt="Last commit" /></a>
-    <img src="https://komarev.com/ghpvc/?username=hechangjia&style=flat-square&color=0d1117&label=visitors" alt="Profile views" />
-  </p>
+你好，我是 **贺昌嘉**，在南京邮电大学读书。写代码画漫画，也写代码练日语。
 
-  <p>
-    <a href="https://github.com/hechangjia">GitHub</a>
-    ·
-    <a href="https://github.com/hechangjia/ComicPedia">ComicPedia</a>
-    ·
-    <a href="https://github.com/hechangjia/CloudPaste">CloudPaste</a>
-    ·
-    <a href="https://kana.662613.xyz/">kana-study</a>
-  </p>
-</div>
+### `~/projects`
 
-## `./status`
+<a href="https://github.com/hechangjia/ComicPedia"><img src="./assets/comic.svg" align="left" width="68" alt=""></a>
+**[ComicPedia](https://github.com/hechangjia/ComicPedia)** &nbsp; `Next.js` `SQLite`<br>
+把李清照的《如梦令》交给 AI，先拆成分镜，再一格格画成水彩漫画。<br>
+[看生成流程](https://github.com/hechangjia/ComicPedia/blob/master/docs/CREATION_FLOW.md) · [本地运行](https://github.com/hechangjia/ComicPedia#快速开始)
 
-```text
-[identity]   Bruce Chia / 贺昌嘉
-[base]       Nanjing University of Posts and Telecommunications
-[mode]       building · shipping · learning
-[focus]      AI-native products · edge computing · self-hosted infrastructure
-```
-
-## `./now --live`
-
-#### `01 · build` — [ComicPedia](https://github.com/hechangjia/ComicPedia)
-
-把一个主题变成完整漫画。LLM 写分镜，AI 批量生成画面，Agent 负责质量闭环。
-
-#### `02 · maintain` — [CloudPaste](https://github.com/hechangjia/CloudPaste)
-
-Serverless 文件管理与文本分享。多存储聚合、WebDAV 挂载、在线预览。
-
-#### `03 · learn` — [kana-study](https://github.com/hechangjia/kana-study)
-
-五十音学习工具。发音、笔顺、认读练习和离线使用，边做边学日语。
-
-## `./projects --featured`
-
-### [ComicPedia](https://github.com/hechangjia/ComicPedia)
-
-AI 驱动的漫画生成器，把主题研究、分镜编写、画面生成和质量检查串成一条可运行的创作管线。
-
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/github/stars/hechangjia/ComicPedia?style=flat-square&color=161b22" alt="ComicPedia stars" />
-
-### [CloudPaste](https://github.com/hechangjia/CloudPaste)
-
-Serverless 文件管理与 Markdown 分享工具，连接 S3、WebDAV、OneDrive、Google Drive 等存储。
-
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" /> <img src="https://img.shields.io/badge/Serverless-161b22?style=flat-square&logo=serverless&logoColor=white" alt="Serverless" />
-
-### [kana-study](https://github.com/hechangjia/kana-study)
-
-中文界面的日语假名学习页，支持 208 张字卡、动态笔顺、真人发音、听音辨认和专注模式。
-
-<img src="https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript" /> <a href="https://kana.662613.xyz/"><img src="https://img.shields.io/badge/live-kana.662613.xyz-161b22?style=flat-square" alt="Live demo" /></a>
-
-### [FireFly](https://github.com/hechangjia/FireFly)
-
-清新、可配置的 Astro 博客主题，支持多布局、全文搜索、国际化和亮暗色模式。Fork 自 [CuteLeaf/Firefly](https://github.com/CuteLeaf/Firefly)。
-
-<img src="https://img.shields.io/badge/Astro-FF5D01?style=flat-square&logo=astro&logoColor=white" alt="Astro" /> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-
-### [ImgBed](https://github.com/hechangjia/ImgBed)
-
-图片与文件托管服务，连接 Cloudflare、S3、WebDAV 等后端。Fork 自 [MarSeventh/CloudFlare-ImgBed](https://github.com/MarSeventh/CloudFlare-ImgBed)。
-
-<img src="https://img.shields.io/badge/edge--native-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Edge native" /> <img src="https://img.shields.io/badge/MIT-161b22?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="MIT" />
-
-### [more experiments →](https://github.com/hechangjia)
-
-这里放着正在生长的项目、迁移中的想法，以及偶尔会被重新发明的轮子。
-
-`read the code · run the demo · open an issue`
-
-## `./stack`
-
-```text
-languages    TypeScript · JavaScript · HTML · CSS
-frontend     React · Next.js · Astro · Tailwind CSS
-backend      Node.js · SQLite · REST APIs
-infra        Cloudflare Workers · Docker · WebDAV · S3
-workflow     Git · GitHub Actions · Markdown · AI-assisted coding
-```
+<a href="https://kana.662613.xyz/"><img src="./assets/kana.svg" align="left" width="68" alt=""></a>
+**[五十音手帖](https://kana.662613.xyz/)** &nbsp; `kana-study`<br>
+208 张假名字卡。听发音、跟着笔顺写，或只听声音敲出罗马音。<br>
+[开始练习](https://kana.662613.xyz/drill.html) · [查看源码](https://github.com/hechangjia/kana-study)
 
 <details>
-<summary><code>./lab-map --ascii</code></summary>
+<summary><code>./quiz</code>　シ 和 ツ，哪个读 shi？</summary>
 
-```text
-                          ┌─────────────────────┐
-                          │      ideas.txt      │
-                          └──────────┬──────────┘
-                                     │
-                   ┌─────────────────┼─────────────────┐
-                   ▼                 ▼                 ▼
-          ┌────────────────┐ ┌───────────────┐ ┌───────────────┐
-          │  AI pipelines  │ │ edge services │ │ tiny utilities│
-          │  ComicPedia   │ │ CloudPaste    │ │ kana-study    │
-          └───────┬────────┘ └──────┬────────┘ └──────┬────────┘
-                  └─────────────────┼─────────────────┘
-                                    ▼
-                         ┌─────────────────────┐
-                         │  ship · learn · log │
-                         └─────────────────────┘
-```
+**シ** 读 *shi*，**ツ** 读 *tsu*。看最后一笔，シ 从左下往右上挑，ツ 从右上往左下撇。
+
+[再练一题 →](https://kana.662613.xyz/drill.html)
+
 </details>
 
-## `./metrics`
+<details>
+<summary><code>~/forks</code>　自托管与博客</summary>
 
-<p align="center">
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hechangjia&theme=github_dark" alt="GitHub contribution summary" />
-</p>
+- [CloudPaste](https://github.com/hechangjia/CloudPaste) · 文件与文本分享，Fork 自 [ling-drag0n/CloudPaste](https://github.com/ling-drag0n/CloudPaste)
+- [ImgBed](https://github.com/hechangjia/ImgBed) · 自托管图床，Fork 自 [MarSeventh/CloudFlare-ImgBed](https://github.com/MarSeventh/CloudFlare-ImgBed)
+- [FireFly](https://github.com/hechangjia/FireFly) · Astro 博客主题，Fork 自 [CuteLeaf/Firefly](https://github.com/CuteLeaf/Firefly)
 
-<p align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=hechangjia&theme=github-dark&hide_border=true&background=0d1117&ring=22d3ee&fire=f472b6&currStreakLabel=a7f3d0&sideLabels=94a3b8&dates=94a3b8" alt="GitHub streak" />
-</p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/github/commit-activity/m/hechangjia/hechangjia?style=flat-square&label=commits%20this%20month" alt="Commits this month" />
-  <img src="https://img.shields.io/github/created-at/hechangjia/hechangjia?style=flat-square&label=profile%20repo%20created" alt="Profile repo created" />
-  <img src="https://img.shields.io/github/repo-size/hechangjia/hechangjia?style=flat-square&label=README%20repo%20size" alt="Repository size" />
-</p>
+---
 
-## `./connect`
-
-```bash
-$ git clone https://github.com/hechangjia/hechangjia
-$ echo "feel free to open an issue, discussion or pull request"
-```
-
-<p align="center">
-  <sub>built with markdown, a little SVG, and too many terminal tabs · 2026</sub>
-</p>
+[全部仓库](https://github.com/hechangjia?tab=repositories) &nbsp;·&nbsp; [主页源码](https://github.com/hechangjia/hechangjia) &nbsp;·&nbsp; ![主页访问量](https://komarev.com/ghpvc/?username=hechangjia&style=flat-square&color=0d1117&label=visitors)
