@@ -12,7 +12,7 @@
 </pre>
 
 <p>
-  <a href="https://github.com/hechangjia?tab=followers"><img src="https://img.shields.io/github/followers/hechangjia?label=followers&style=flat-square&color=0d1117&labelColor=161b22" alt="GitHub followers" /></a>
+  <a href="https://github.com/hechangjia?tab=followers"><img src="https://img.shields.io/github/followers/hechangjia?label=followers&style=flat-square&labelColor=161b22" alt="GitHub followers" /></a>
   <a href="https://github.com/hechangjia?tab=repositories"><img src="https://img.shields.io/github/stars/hechangjia?affiliations=OWNER&style=flat-square&color=0d1117&labelColor=161b22" alt="GitHub stars" /></a>
   <a href="https://github.com/hechangjia/hechangjia/commits/master"><img src="https://img.shields.io/github/last-commit/hechangjia/hechangjia?style=flat-square&color=0d1117&labelColor=161b22" alt="Last commit" /></a>
   <img src="https://komarev.com/ghpvc/?username=hechangjia&style=flat-square&color=0d1117&label=visitors" alt="Profile views" />
@@ -71,7 +71,7 @@ I like building tools that sit at the intersection of **AI**, **creative workflo
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/hechangjia/ImgBed">ImgBed</a></h3>
-      <p>面向自托管场景的图片与文件存储服务，连接 Cloudflare、S3、WebDAV 等存储后端。</p>
+      <p>面向自托管场景的图片与文件存储服务，连接 Cloudflare、S3、WebDAV 等存储后端。Fork 自 CloudFlare-ImgBed。</p>
       <p>
         <img src="https://img.shields.io/badge/Edge--native-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Edge native" />
         <img src="https://img.shields.io/badge/MIT-161b22?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="MIT" />
@@ -79,7 +79,7 @@ I like building tools that sit at the intersection of **AI**, **creative workflo
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/hechangjia/FireFly">FireFly</a></h3>
-      <p>清新、可配置的 Astro 博客主题，支持多布局、全文搜索、国际化和亮暗色模式。</p>
+      <p>清新、可配置的 Astro 博客主题，支持多布局、全文搜索、国际化和亮暗色模式。Fork 自 Firefly。</p>
       <p>
         <img src="https://img.shields.io/badge/Astro-FF5D01?style=flat-square&logo=astro&logoColor=white" alt="Astro" />
         <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
