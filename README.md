@@ -30,82 +30,55 @@
 
 ## `./now --live`
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>01 · build</h3>
-      <a href="https://github.com/hechangjia/ComicPedia"><strong>ComicPedia</strong></a>
-      <p>把一个主题变成完整漫画。LLM 写分镜，AI 批量生成画面，Agent 负责质量闭环。</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>02 · maintain</h3>
-      <a href="https://github.com/hechangjia/CloudPaste"><strong>CloudPaste</strong></a>
-      <p>Serverless 文件管理与文本分享。多存储聚合、WebDAV 挂载、在线预览。</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>03 · learn</h3>
-      <a href="https://github.com/hechangjia/kana-study"><strong>kana-study</strong></a>
-      <p>五十音学习工具。发音、笔顺、认读练习和离线使用，边做边学日语。</p>
-    </td>
-  </tr>
-</table>
+#### `01 · build` — [ComicPedia](https://github.com/hechangjia/ComicPedia)
+
+把一个主题变成完整漫画。LLM 写分镜，AI 批量生成画面，Agent 负责质量闭环。
+
+#### `02 · maintain` — [CloudPaste](https://github.com/hechangjia/CloudPaste)
+
+Serverless 文件管理与文本分享。多存储聚合、WebDAV 挂载、在线预览。
+
+#### `03 · learn` — [kana-study](https://github.com/hechangjia/kana-study)
+
+五十音学习工具。发音、笔顺、认读练习和离线使用，边做边学日语。
 
 ## `./projects --featured`
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/hechangjia/ComicPedia">ComicPedia</a></h3>
-      <p>AI 驱动的漫画生成器，把主题研究、分镜编写、画面生成和质量检查串成一条可运行的创作管线。</p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
-        <img src="https://img.shields.io/github/stars/hechangjia/ComicPedia?style=flat-square&color=161b22" alt="ComicPedia stars" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/hechangjia/CloudPaste">CloudPaste</a></h3>
-      <p>Serverless 文件管理与 Markdown 分享工具，连接 S3、WebDAV、OneDrive、Google Drive 等存储。</p>
-      <p>
-        <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-        <img src="https://img.shields.io/badge/Serverless-161b22?style=flat-square&logo=serverless&logoColor=white" alt="Serverless" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/hechangjia/kana-study">kana-study</a></h3>
-      <p>中文界面的日语假名学习页，支持 208 张字卡、动态笔顺、真人发音、听音辨认和专注模式。</p>
-      <p>
-        <img src="https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript" />
-        <a href="https://kana.662613.xyz/"><img src="https://img.shields.io/badge/live-kana.662613.xyz-161b22?style=flat-square" alt="Live demo" /></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/hechangjia/FireFly">FireFly</a></h3>
-      <p>清新、可配置的 Astro 博客主题，支持多布局、全文搜索、国际化和亮暗色模式。Fork 自 <a href="https://github.com/CuteLeaf/Firefly">CuteLeaf/Firefly</a>。</p>
-      <p>
-        <img src="https://img.shields.io/badge/Astro-FF5D01?style=flat-square&logo=astro&logoColor=white" alt="Astro" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/hechangjia/ImgBed">ImgBed</a></h3>
-      <p>图片与文件托管服务，连接 Cloudflare、S3、WebDAV 等后端。Fork 自 <a href="https://github.com/MarSeventh/CloudFlare-ImgBed">MarSeventh/CloudFlare-ImgBed</a>。</p>
-      <p>
-        <img src="https://img.shields.io/badge/edge--native-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Edge native" />
-        <img src="https://img.shields.io/badge/MIT-161b22?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="MIT" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/hechangjia">more experiments →</a></h3>
-      <p>这里放着正在生长的项目、迁移中的想法，以及偶尔会被重新发明的轮子。</p>
-      <p><code>read the code · run the demo · open an issue</code></p>
-    </td>
-  </tr>
-</table>
+### [ComicPedia](https://github.com/hechangjia/ComicPedia)
+
+AI 驱动的漫画生成器，把主题研究、分镜编写、画面生成和质量检查串成一条可运行的创作管线。
+
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/github/stars/hechangjia/ComicPedia?style=flat-square&color=161b22" alt="ComicPedia stars" />
+
+### [CloudPaste](https://github.com/hechangjia/CloudPaste)
+
+Serverless 文件管理与 Markdown 分享工具，连接 S3、WebDAV、OneDrive、Google Drive 等存储。
+
+<img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" /> <img src="https://img.shields.io/badge/Serverless-161b22?style=flat-square&logo=serverless&logoColor=white" alt="Serverless" />
+
+### [kana-study](https://github.com/hechangjia/kana-study)
+
+中文界面的日语假名学习页，支持 208 张字卡、动态笔顺、真人发音、听音辨认和专注模式。
+
+<img src="https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript" /> <a href="https://kana.662613.xyz/"><img src="https://img.shields.io/badge/live-kana.662613.xyz-161b22?style=flat-square" alt="Live demo" /></a>
+
+### [FireFly](https://github.com/hechangjia/FireFly)
+
+清新、可配置的 Astro 博客主题，支持多布局、全文搜索、国际化和亮暗色模式。Fork 自 [CuteLeaf/Firefly](https://github.com/CuteLeaf/Firefly)。
+
+<img src="https://img.shields.io/badge/Astro-FF5D01?style=flat-square&logo=astro&logoColor=white" alt="Astro" /> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+
+### [ImgBed](https://github.com/hechangjia/ImgBed)
+
+图片与文件托管服务，连接 Cloudflare、S3、WebDAV 等后端。Fork 自 [MarSeventh/CloudFlare-ImgBed](https://github.com/MarSeventh/CloudFlare-ImgBed)。
+
+<img src="https://img.shields.io/badge/edge--native-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Edge native" /> <img src="https://img.shields.io/badge/MIT-161b22?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="MIT" />
+
+### [more experiments →](https://github.com/hechangjia)
+
+这里放着正在生长的项目、迁移中的想法，以及偶尔会被重新发明的轮子。
+
+`read the code · run the demo · open an issue`
 
 ## `./stack`
 
